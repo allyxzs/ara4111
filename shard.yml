@@ -1,0 +1,7 @@
+name: ara4111
+version: 1.0.0
+description: ARA 4111 Organizer Fish & Aquariums pet care agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
